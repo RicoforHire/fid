@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paws & Paths | Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Paws & Paths Animal Rescue</h1>
+    <p>Every Paw Deserves a Path Home!</p>
+</header>
+
+<main>
+    <section class="hero">
+        <h2>Give an Animal a Second Chance</h2>
+        <p>We believe every animal deserves safety, kindness,
+        and a family to call their own. Join us in making a
+        difference for animals in our community.</p>
+        <a class="button" href="adopt.html">Meet Our Animals</a>
+    </section>
+
+    <img class="feature-image"
+    src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1200"
+    alt="Happy dogs enjoying time together">
+
+    <h2>Making a Difference Together</h2>
+    <p>Paws & Paths Animal Rescue is a fictional nonprofit
+    organization dedicated to helping abandoned and neglected
+    animals find permanent homes. Our team provides shelter,
+    nutritious food, medical attention, and love while animals
+    wait for adoption.</p>
+
+    <div class="content-grid">
+        <section class="card">
+            <h3>Find Your New Best Friend</h3>
+            <p>Explore our available pets and discover the
+            perfect companion for your household.</p>
+            <a class="button" href="">View Pets</a>
+        </section>
+
+        <section class="card">
+            <h3>Become a Volunteer</h3>
+            <p>Help with animal care, community outreach,
+            and adoption events.</p>
+            <a class="button" href="volunteer.html">Get Involved</a>
+        </section>
+
+        <section class="card">
+            <h3>Join Our Events</h3>
+            <p>Meet other animal lovers and support our
+            rescue mission at community events.</p>
+            <a class="button" href="">See Events</a>
+        </section>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2026 Paws & Paths Animal Rescue</p>
+    <p>Designed by Ricardo G. Mercado Moreno</p>
+</footer>
+
+</body>
+</html>
+<style class="css">
+/* Paws & Paths Animal Rescue - External Stylesheet */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Nunito', sans-serif;
+    background-color: #f8f5ed;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #285943;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+header p {
+    margin: 5px 0 0;
+}
+
+nav {
+    background-color: #193d30;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 22px;
+    display: block;
+    font-weight: 700;
+}
+
+nav a:hover {
+    background-color: #e89b43;
+    color: #193d30;
+}
+
+nav a:focus {
+    outline: 3px solid white;
+    outline-offset: -4px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+    min-height: 450px;
+}
+
+h2 {
+    color: #285943;
+    margin-top: 25px;
+}
+
+h3 {
+    color: #a85f27;
+}
+
+.hero {
+    background-color: #e9e3d4;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.feature-image {
+    width: 100%;
+    max-height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+.button {
+    display: inline-block;
+    background-color: #e89b43;
+    color: #193d30;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.button:hover {
+    background-color: #285943;
+    color: white;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.contact-box {
+    background-color: #e9e3d4;
+    padding: 25px;
+    border-left: 5px solid #e89b43;
+    margin: 20px 0;
+}
+
+footer {
+    background-color: #193d30;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #f5c47d;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    nav a {
+        padding: 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .hero {
+        padding: 20px;
+    }
+}
+</style>
