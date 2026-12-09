@@ -1,33 +1,220 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <a href="index.html">Home</a>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Black Goose Bistro Gallery</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <style>
+        /* Overall page styling */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f8f3e9;
+            color: #333333;
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.7;
+        }
+
+        /* Header styling */
+        header {
+            background-color: #24342e;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        h1 {
+            font-family: 'Lora', serif;
+            font-size: 38px;
+            margin: 10px 0 20px;
+            color: #f3c969;
+        }
+
+        /* Navigation styling */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0 0;
+        }
+
+        nav li {
+            display: inline-block;
+            margin: 5px 12px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #f3c969;
+        }
+
+        /* Main content styling */
+        main {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 25px;
+        }
+
+        section {
+            background-color: #ffffff;
+            padding: 25px 30px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        h2 {
+            font-family: 'Lora', serif;
+            color: #345448;
+            font-size: 25px;
+            border-bottom: 2px solid #e5c477;
+            padding-bottom: 8px;
+        }
+
+        p {
+            font-size: 16px;
+        }
+
+        /* Gallery image styling */
+        .gallery-image {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px 0;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.10);
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-image:hover {
+            transform: scale(1.02);
+        }
+
+        /* Image link styling */
+        .gallery-link {
+            display: inline-block;
+        }
+
+        /* Footer styling */
+        footer {
+            background-color: #24342e;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+
+        /* Mobile-friendly layout */
+        @media (max-width: 600px) {
+            header {
+                padding: 20px 10px;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            nav li {
+                display: block;
+                margin: 10px;
+            }
+
+            main {
+                margin: 20px auto;
+                padding: 0 15px;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
     </style>
 </head>
+
 <body>
-    <h1>Black Goose Bistro Gallery</h1>
-    <p>
-        "Not is our food good, it's also good-looking! Our patrons often stop to admire our fare with a quick Instagram before digging in. We've collected a few of our favorite shots here."
-    </p>
 
-    <h2>Our Baked Goods</h2>
-        <img src="images/bread-200.jpg" alt="close-up of sliced rustic bread">
-    <br>
-    <p>
-        "We start our day at the crack of dawn to bake our own muffins, bread, and dinner rolls. Loaves not used that day are donated to the local food shelter."
-    </p>
+    <header>
+        <h1>Black Goose Bistro Gallery</h1>
 
-    <h2>Our Burgers</h2>
-    <p>
-        "People come from all over to enjoy our lovingly made burgers. We grind our own locally-sourced organic beef and turkey so you know it's fresh and free from fillers and other nonsense. Go for one of our creative topping combos or stick with the classics."
-    </p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bgnews.html">Menu</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="bgnews.html">News</a></li>
+                <li><a href="cooking.html">Cooking with Daniel</a></li>
+                <li>Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <h2>Catch of the Day</h2>
-    <p>
-        "Our chef works with local fisherman to pick the freshest the sea has to offer for our daily seafood special. Our Roast Cod Caponata with Roasted Potatoes is an old favorite with our regulars."
-    </p>
+    <main>
+
+        <section>
+            <p>
+                Not only is our food good, it's also good-looking!
+                Our patrons often stop to admire our fare with a quick
+                Instagram before digging in. We've collected a few of
+                our favorite shots here.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Baked Goods</h2>
+
+            <a class="gallery-link" href="bread.html">
+                <img class="gallery-image"
+                     src="thumbnails/bread-200.jpg"
+                     alt="Close-up of sliced rustic bread">
+            </a>
+
+            <p>
+                We start our day at the crack of dawn to bake our own
+                muffins, bread, and dinner rolls. Loaves not used that
+                day are donated to the local food shelter.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Burgers</h2>
+
+            <p>
+                People come from all over to enjoy our lovingly made
+                burgers. We grind our own locally-sourced organic beef
+                and turkey so you know it's fresh and free from fillers
+                and other nonsense. Go for one of our creative topping
+                combos or stick with the classics.
+            </p>
+        </section>
+
+        <section>
+            <h2>Catch of the Day</h2>
+
+            <p>
+                Our chef works with local fishermen to pick the freshest
+                the sea has to offer for our daily seafood special.
+                Our Roast Cod Caponata with Roasted Potatoes is an old
+                favorite with our regulars.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Black Goose Bistro</p>
+    </footer>
+
 </body>
 </html>
