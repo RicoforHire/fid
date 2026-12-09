@@ -1,53 +1,273 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset="utf-8">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Black Goose Bistro News</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* Overall page styling */
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #f8f3e9;
+      color: #333333;
+      font-family: 'Open Sans', sans-serif;
+      line-height: 1.7;
+    }
+
+    /* Header styling */
+    header {
+      background-color: #24342e;
+      color: #ffffff;
+      text-align: center;
+      padding: 30px 20px;
+    }
+
+    h1 {
+      font-family: 'Lora', serif;
+      font-size: 38px;
+      margin: 10px 0 20px;
+      color: #f3c969;
+    }
+
+    /* Navigation styling */
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0;
+    }
+
+    nav li {
+      display: inline-block;
+      margin: 5px 12px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #f3c969;
+    }
+
+    /* Main content styling */
+    main {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 25px;
+    }
+
+    article {
+      background-color: #ffffff;
+      padding: 25px 30px;
+      margin-bottom: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    article header {
+      background: none;
+      color: #333333;
+      text-align: left;
+      padding: 0;
+    }
+
+    h2 {
+      font-family: 'Lora', serif;
+      color: #345448;
+      font-size: 25px;
+      border-bottom: 2px solid #e5c477;
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      font-family: 'Lora', serif;
+      color: #345448;
+      font-size: 21px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+
+    /* Menu styling */
+    section {
+      margin-top: 25px;
+    }
+
+    dl {
+      margin-top: 15px;
+    }
+
+    dt {
+      font-weight: 700;
+      color: #345448;
+      margin-top: 15px;
+    }
+
+    dd {
+      margin-left: 0;
+      margin-bottom: 15px;
+    }
+
+    .price {
+      display: inline-block;
+      color: #c28b32;
+      font-weight: 700;
+      margin-left: 8px;
+    }
+
+    /* Footer styling */
+    footer {
+      background-color: #24342e;
+      color: #ffffff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    /* Mobile-friendly layout */
+    @media (max-width: 600px) {
+      header {
+        padding: 20px 10px;
+      }
+
+      h1 {
+        font-size: 29px;
+      }
+
+      nav li {
+        display: block;
+        margin: 10px;
+      }
+
+      main {
+        margin: 20px auto;
+        padding: 0 15px;
+      }
+
+      article {
+        padding: 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
+
 <header>
   <h1>The Black Goose Bistro News</h1>
+
   <nav>
     <ul>
       <li><a href="index.html">Home</a></li>
-      <li>Menu</li>
-      <li>News</li>
-      <li>Contact</li>
+      <li><a href="bgnews.html">Menu</a></li>
+      <li><a href="bgnews.html">News</a></li>
+      <li>Contact</a></li>
     </ul>
   </nav>
-</header><article><header>
+</header>
 
-<h2>Summer Menu Items</h2>
-<p><time datetime="2016-06-18">posted by BGB, June 18, 2017</time></p>
-</header><p>Our chef has been busy putting together the perfect menu for the summer months. Stop by to try these appetizers and main courses while the days are still long.</p><section><dl>
+<main>
 
-Appetizers
-<dt>Black bean purses</dt>
-<dd>Spicy black bean and a blend of Mexican cheeses wrapped in sheets of phyl-lo and baked until golden.<span class="price">$3.95</span></dd>
-</dl></section>
+  <article>
+    <header>
+      <h2>Summer Menu Items</h2>
+      <p><time datetime="2017-06-18">Posted by BGB, June 18, 2017</time></p>
+    </header>
 
-<section id="Main courses"> <h3>Main courses</h3> <dl>
+    <p>
+      Our chef has been busy putting together the perfect menu for the summer months.
+      Stop by to try these appetizers and main courses while the days are still long.
+    </p>
 
-<dt>Shrimp sate kebabs with peanut sauce</dt>
-<dd>Skewers of shrimp marinated in lemongrass, garlic, and fish sauce then grilled to perfection. Served with spicy peanut sauce and jasmine rice. <span class="price">$12.95</span></dd>
+    <section>
+      <h3>Appetizers</h3>
+      <dl>
+        <dt>Black bean purses</dt>
+        <dd>
+          Spicy black bean and a blend of Mexican cheeses wrapped in sheets of phyllo
+          and baked until golden.
+          <span class="price">$3.95</span>
+        </dd>
+      </dl>
+    </section>
 
-<dt></dt>Jerk rotisserie chicken with fried plantains -- new item!</dt>
-<dd>Tender chicken slow-roasted on the rotisserie, flavored with spicy and fragrant jerk sauce and served with fried plantains and fresh mango. <span class="price">$12.95</span></dd>
-</dl></section></article>
-<article><header>
-<h2>Low and Slow</h2>
-<p>posted by BGB, <time datetime="2016-11-15">November 15, 2016</time></p>
-</header><p>This week I am <em>extremely</em> excited about a new cooking technique called <dfn><i>sous vide</i></dfn>. In <i>sous vide</i> cooking, you submerge the food (usually vacuum-sealed in plastic) into a water bath that is precisely set to the target temperature you want the food to be cooked to. In his book, <cite>Cooking for Geeks</cite>, Jeff Potter describes it as <q>ultra-low-temperature poaching.</q></p>
+    <section>
+      <h3>Main courses</h3>
+      <dl>
+        <dt>Shrimp sate kebabs with peanut sauce</dt>
+        <dd>
+          Skewers of shrimp marinated in lemongrass, garlic, and fish sauce then
+          grilled to perfection. Served with spicy peanut sauce and jasmine rice.
+          <span class="price">$12.95</span>
+        </dd>
 
-<p>Next month, we will be serving <b><i>Sous Vide</i> Salmon with Dill Hollandaise</b>. To reserve a seat at the chef table, contact us before <time datetime="2016-11-30">November 30</time>.</p>
+        <dt>Jerk rotisserie chicken with fried plantains -- new item!</dt>
+        <dd>
+          Tender chicken slow-roasted on the rotisserie, flavored with spicy and
+          fragrant jerk sauce and served with fried plantains and fresh mango.
+          <span class="price">$12.95</span>
+        </dd>
+      </dl>
+    </section>
+  </article>
 
+  <article>
+    <header>
+      <h2>Low and Slow</h2>
+      <p>
+        Posted by BGB,
+        <time datetime="2016-11-15">November 15, 2016</time>
+      </p>
+    </header>
 
-<p>Location: <br>Baker's Corner, Seekonk, MA</p>
-<p>Hours: <br>Tuesday to Saturday, <time datetime="11:00">11am</time> to <time datetime="23:00">11pm</time></p>
+    <p>
+      This week I am <em>extremely</em> excited about a new cooking technique
+      called <dfn><i>sous vide</i></dfn>. In <i>sous vide</i> cooking, you
+      submerge the food (usually vacuum-sealed in plastic) into a water bath
+      that is precisely set to the target temperature you want the food to
+      be cooked to. In his book, <cite>Cooking for Geeks</cite>, Jeff Potter
+      describes it as <q>ultra-low-temperature poaching.</q>
+    </p>
 
+    <p>
+      Next month, we will be serving <b><i>Sous Vide</i> Salmon with Dill
+      Hollandaise</b>. To reserve a seat at the chef table, contact us before
+      <time datetime="2016-11-30">November 30</time>.
+    </p>
 
-<p><small>All content copyright 2024, Black Goose Bistro</small></p>
-</article>
+    <p>
+      Location:<br>
+      Baker's Corner, Seekonk, MA
+    </p>
+
+    <p>
+      Hours:<br>
+      Tuesday to Saturday,
+      <time datetime="11:00">11am</time> to
+      <time datetime="23:00">11pm</time>
+    </p>
+  </article>
+
+</main>
+
 <footer>
+  <p><small>All content copyright 2024, Black Goose Bistro</small></p>
+</footer>
+
 </body>
 </html>
